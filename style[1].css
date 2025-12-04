@@ -1,0 +1,99 @@
+:root{
+  --accent1: #1db954;
+  --accent2: #1ed760;
+  --bg1: linear-gradient(135deg,#0f172a 10%, #0b2545 60%);
+  --glass: rgba(255,255,255,0.06);
+  --card-bg: #ffffff;
+  --card-hover: rgba(29,185,84,0.05);
+}
+
+body{
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#f8fafc,#e2e8f0);
+  color:#0f172a;
+  margin:0;
+}
+
+.hero{
+  background: radial-gradient(circle at 10% 20%, rgba(29,185,84,0.1), transparent 10%), 
+              linear-gradient(135deg,#052235 0%, #062c48 100%);
+  padding: 60px 0;
+  color:#fff;
+  text-align: center;
+}
+
+.hero .display-5{
+  color: #fff;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+
+.glass{
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius:16px;
+  backdrop-filter: blur(10px);
+}
+
+.demo-card{
+  color: #e6f3ea;
+}
+
+.demo-art{
+  width: 80px; height:80px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+  display:flex; align-items:center; justify-content:center;
+  border-radius:16px; font-size:32px; color:var(--accent1);
+}
+
+.mood-btn{
+  transition: transform .12s ease, background-color .3s ease;
+}
+.mood-btn:hover{
+  transform: translateY(-3px);
+  background-color: var(--accent2);
+  color: #fff;
+}
+
+.list-card{
+  transition: transform .12s ease, box-shadow .3s ease, background-color .3s ease;
+  border-radius:16px;
+  overflow:hidden;
+  background-color: var(--card-bg);
+}
+.list-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(15,23,42,0.15);
+  background-color: var(--card-hover);
+}
+
+.track-meta{
+  font-size: .88rem;
+  color: #555;
+  font-weight: 500;
+}
+
+.card-body .stats{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  font-size:.85rem;
+  color:#444;
+  margin-top:10px;
+}
+.stat-pill{
+  background: #f1f5f9;
+  padding:6px 10px;
+  border-radius:12px;
+  font-weight: 500;
+  color:#0f172a;
+}
+
+.small-muted{
+  font-size:.85rem;
+  color:#718096;
+}
+
+@media (max-width:767px){
+  .hero{ padding:40px 15px;}
+  .demo-art{ width:60px; height:60px; font-size:24px;}
+}
